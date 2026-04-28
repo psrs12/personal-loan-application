@@ -1,0 +1,16 @@
+server:
+  ssl:
+    enabled: false
+
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  kafka:
+    properties:
+      security.protocol: PLAINTEXT
+    ssl:
+      trust-store-location:
+      trust-store-password:
+      key-store-location:
+      key-store-password:
